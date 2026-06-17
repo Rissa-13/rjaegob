@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactElement } from "react";
+import { LG_010102 } from "./page/login/LG_010102";
 import { MD_050101 } from "./page/model/MD_050101";
 import { MD_050102 } from "./page/model/MD_050102";
 import { Template } from "./page/Template/Template";
@@ -10,6 +11,11 @@ interface Route {
   element: ReactElement;
 }
 const ROUTES: Route[] = [
+  {
+    path: "/login/LG_010102",
+    title: "LG_010102 · 회원가입 완료",
+    element: <LG_010102 />,
+  },
   {
     path: "/model/MD_050101",
     title: "MD_050101 · 모델 탐색",
